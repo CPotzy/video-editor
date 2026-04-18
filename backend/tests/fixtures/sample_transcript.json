@@ -1,0 +1,185 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.45,
+      "text": "So today we're going to talk about",
+      "words": [
+        {"text": "So", "start": 0.5, "end": 0.72, "confidence": 0.95},
+        {"text": "today", "start": 0.74, "end": 1.1, "confidence": 0.98},
+        {"text": "we're", "start": 1.12, "end": 1.35, "confidence": 0.97},
+        {"text": "going", "start": 1.37, "end": 1.62, "confidence": 0.96},
+        {"text": "to", "start": 1.64, "end": 1.78, "confidence": 0.97},
+        {"text": "talk", "start": 1.8, "end": 2.1, "confidence": 0.99},
+        {"text": "about", "start": 2.12, "end": 2.45, "confidence": 0.98}
+      ]
+    },
+    {
+      "start": 2.8,
+      "end": 5.35,
+      "text": "um building a video editing pipeline",
+      "words": [
+        {"text": "um", "start": 2.8, "end": 3.1, "confidence": 0.72},
+        {"text": "building", "start": 3.5, "end": 3.95, "confidence": 0.97},
+        {"text": "a", "start": 3.97, "end": 4.05, "confidence": 0.96},
+        {"text": "video", "start": 4.08, "end": 4.45, "confidence": 0.99},
+        {"text": "editing", "start": 4.47, "end": 4.85, "confidence": 0.98},
+        {"text": "pipeline", "start": 4.87, "end": 5.35, "confidence": 0.95}
+      ]
+    },
+    {
+      "start": 5.8,
+      "end": 8.55,
+      "text": "and uh how it actually works in practice",
+      "words": [
+        {"text": "and", "start": 5.8, "end": 5.95, "confidence": 0.97},
+        {"text": "uh", "start": 6.0, "end": 6.3, "confidence": 0.65},
+        {"text": "how", "start": 6.7, "end": 6.9, "confidence": 0.98},
+        {"text": "it", "start": 6.92, "end": 7.02, "confidence": 0.97},
+        {"text": "actually", "start": 7.05, "end": 7.55, "confidence": 0.96},
+        {"text": "works", "start": 7.57, "end": 7.9, "confidence": 0.99},
+        {"text": "in", "start": 7.92, "end": 8.02, "confidence": 0.97},
+        {"text": "practice", "start": 8.05, "end": 8.55, "confidence": 0.98}
+      ]
+    },
+    {
+      "start": 10.2,
+      "end": 13.55,
+      "text": "The first step is you know transcribing the audio",
+      "words": [
+        {"text": "The", "start": 10.2, "end": 10.38, "confidence": 0.97},
+        {"text": "first", "start": 10.4, "end": 10.72, "confidence": 0.98},
+        {"text": "step", "start": 10.74, "end": 11.05, "confidence": 0.99},
+        {"text": "is", "start": 11.07, "end": 11.2, "confidence": 0.96},
+        {"text": "you", "start": 11.5, "end": 11.65, "confidence": 0.88},
+        {"text": "know", "start": 11.67, "end": 11.9, "confidence": 0.85},
+        {"text": "transcribing", "start": 12.3, "end": 12.95, "confidence": 0.94},
+        {"text": "the", "start": 12.97, "end": 13.1, "confidence": 0.97},
+        {"text": "audio", "start": 13.12, "end": 13.55, "confidence": 0.98}
+      ]
+    },
+    {
+      "start": 13.9,
+      "end": 17.75,
+      "text": "and then we detect all the silence gaps like between sentences",
+      "words": [
+        {"text": "and", "start": 13.9, "end": 14.05, "confidence": 0.97},
+        {"text": "then", "start": 14.07, "end": 14.3, "confidence": 0.96},
+        {"text": "we", "start": 14.32, "end": 14.45, "confidence": 0.97},
+        {"text": "detect", "start": 14.47, "end": 14.85, "confidence": 0.98},
+        {"text": "all", "start": 14.87, "end": 15.02, "confidence": 0.97},
+        {"text": "the", "start": 15.04, "end": 15.15, "confidence": 0.96},
+        {"text": "silence", "start": 15.17, "end": 15.6, "confidence": 0.95},
+        {"text": "gaps", "start": 15.62, "end": 15.95, "confidence": 0.97},
+        {"text": "like", "start": 16.3, "end": 16.5, "confidence": 0.78},
+        {"text": "between", "start": 16.8, "end": 17.2, "confidence": 0.97},
+        {"text": "sentences", "start": 17.22, "end": 17.75, "confidence": 0.96}
+      ]
+    },
+    {
+      "start": 19.0,
+      "end": 24.65,
+      "text": "Once we have the edit decision list we basically pick the best clips and reframe them for vertical video",
+      "words": [
+        {"text": "Once", "start": 19.0, "end": 19.3, "confidence": 0.98},
+        {"text": "we", "start": 19.32, "end": 19.42, "confidence": 0.97},
+        {"text": "have", "start": 19.44, "end": 19.65, "confidence": 0.98},
+        {"text": "the", "start": 19.67, "end": 19.78, "confidence": 0.97},
+        {"text": "edit", "start": 19.8, "end": 20.1, "confidence": 0.96},
+        {"text": "decision", "start": 20.12, "end": 20.6, "confidence": 0.95},
+        {"text": "list", "start": 20.62, "end": 20.9, "confidence": 0.97},
+        {"text": "we", "start": 21.2, "end": 21.3, "confidence": 0.97},
+        {"text": "basically", "start": 21.32, "end": 21.85, "confidence": 0.90},
+        {"text": "pick", "start": 21.87, "end": 22.1, "confidence": 0.98},
+        {"text": "the", "start": 22.12, "end": 22.22, "confidence": 0.97},
+        {"text": "best", "start": 22.24, "end": 22.5, "confidence": 0.99},
+        {"text": "clips", "start": 22.52, "end": 22.85, "confidence": 0.98},
+        {"text": "and", "start": 22.87, "end": 22.97, "confidence": 0.97},
+        {"text": "reframe", "start": 23.0, "end": 23.45, "confidence": 0.94},
+        {"text": "them", "start": 23.47, "end": 23.62, "confidence": 0.97},
+        {"text": "for", "start": 23.64, "end": 23.78, "confidence": 0.97},
+        {"text": "vertical", "start": 23.8, "end": 24.25, "confidence": 0.96},
+        {"text": "video", "start": 24.27, "end": 24.65, "confidence": 0.98}
+      ]
+    },
+    {
+      "start": 26.0,
+      "end": 30.4,
+      "text": "The face tracking part is really interesting um because it follows the speaker",
+      "words": [
+        {"text": "The", "start": 26.0, "end": 26.18, "confidence": 0.97},
+        {"text": "face", "start": 26.2, "end": 26.5, "confidence": 0.98},
+        {"text": "tracking", "start": 26.52, "end": 26.95, "confidence": 0.97},
+        {"text": "part", "start": 26.97, "end": 27.2, "confidence": 0.96},
+        {"text": "is", "start": 27.22, "end": 27.35, "confidence": 0.97},
+        {"text": "really", "start": 27.37, "end": 27.7, "confidence": 0.98},
+        {"text": "interesting", "start": 27.72, "end": 28.3, "confidence": 0.99},
+        {"text": "um", "start": 28.5, "end": 28.75, "confidence": 0.70},
+        {"text": "because", "start": 28.9, "end": 29.3, "confidence": 0.97},
+        {"text": "it", "start": 29.32, "end": 29.42, "confidence": 0.96},
+        {"text": "follows", "start": 29.44, "end": 29.85, "confidence": 0.98},
+        {"text": "the", "start": 29.87, "end": 29.98, "confidence": 0.97},
+        {"text": "speaker", "start": 30.0, "end": 30.4, "confidence": 0.99}
+      ]
+    },
+    {
+      "start": 31.5,
+      "end": 35.8,
+      "text": "uh and then we add captions automatically which is sort of the final touch",
+      "words": [
+        {"text": "uh", "start": 31.5, "end": 31.75, "confidence": 0.62},
+        {"text": "and", "start": 31.9, "end": 32.05, "confidence": 0.97},
+        {"text": "then", "start": 32.07, "end": 32.3, "confidence": 0.96},
+        {"text": "we", "start": 32.32, "end": 32.42, "confidence": 0.97},
+        {"text": "add", "start": 32.44, "end": 32.65, "confidence": 0.98},
+        {"text": "captions", "start": 32.67, "end": 33.15, "confidence": 0.97},
+        {"text": "automatically", "start": 33.17, "end": 33.85, "confidence": 0.95},
+        {"text": "which", "start": 33.87, "end": 34.05, "confidence": 0.96},
+        {"text": "is", "start": 34.07, "end": 34.18, "confidence": 0.97},
+        {"text": "sort", "start": 34.2, "end": 34.42, "confidence": 0.82},
+        {"text": "of", "start": 34.44, "end": 34.55, "confidence": 0.83},
+        {"text": "the", "start": 34.57, "end": 34.68, "confidence": 0.97},
+        {"text": "final", "start": 34.7, "end": 35.0, "confidence": 0.98},
+        {"text": "touch", "start": 35.02, "end": 35.35, "confidence": 0.99}
+      ]
+    },
+    {
+      "start": 37.0,
+      "end": 40.85,
+      "text": "I think the key insight here is that automation saves like hours of manual editing",
+      "words": [
+        {"text": "I", "start": 37.0, "end": 37.1, "confidence": 0.97},
+        {"text": "think", "start": 37.12, "end": 37.4, "confidence": 0.98},
+        {"text": "the", "start": 37.42, "end": 37.52, "confidence": 0.97},
+        {"text": "key", "start": 37.54, "end": 37.75, "confidence": 0.99},
+        {"text": "insight", "start": 37.77, "end": 38.2, "confidence": 0.98},
+        {"text": "here", "start": 38.22, "end": 38.45, "confidence": 0.97},
+        {"text": "is", "start": 38.47, "end": 38.58, "confidence": 0.96},
+        {"text": "that", "start": 38.6, "end": 38.78, "confidence": 0.97},
+        {"text": "automation", "start": 38.8, "end": 39.4, "confidence": 0.98},
+        {"text": "saves", "start": 39.42, "end": 39.72, "confidence": 0.99},
+        {"text": "like", "start": 39.8, "end": 40.0, "confidence": 0.75},
+        {"text": "hours", "start": 40.05, "end": 40.35, "confidence": 0.98},
+        {"text": "of", "start": 40.37, "end": 40.47, "confidence": 0.97},
+        {"text": "manual", "start": 40.49, "end": 40.8, "confidence": 0.96},
+        {"text": "editing", "start": 40.82, "end": 41.2, "confidence": 0.98}
+      ]
+    },
+    {
+      "start": 42.5,
+      "end": 45.2,
+      "text": "so yeah that's basically it for the overview",
+      "words": [
+        {"text": "so", "start": 42.5, "end": 42.65, "confidence": 0.96},
+        {"text": "yeah", "start": 42.67, "end": 42.9, "confidence": 0.94},
+        {"text": "that's", "start": 42.92, "end": 43.15, "confidence": 0.97},
+        {"text": "basically", "start": 43.17, "end": 43.7, "confidence": 0.89},
+        {"text": "it", "start": 43.72, "end": 43.82, "confidence": 0.97},
+        {"text": "for", "start": 43.84, "end": 43.98, "confidence": 0.96},
+        {"text": "the", "start": 44.0, "end": 44.1, "confidence": 0.97},
+        {"text": "overview", "start": 44.12, "end": 44.6, "confidence": 0.98}
+      ]
+    }
+  ]
+}
